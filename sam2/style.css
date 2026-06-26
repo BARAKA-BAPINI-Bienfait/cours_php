@@ -1,0 +1,40 @@
+.inputgrand{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 270px;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid rgb(120, 116, 116);
+    margin-top: 18px;
+}
+input{
+     border-radius: 5px;
+     padding: 6px;
+     outline: none;
+}
+.in1, .in2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.in1{
+    margin-top: 16px;
+    
+}
+.g{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+
+}
+.container{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+
+}
+.col-lg-7 select{
+    position: relative;
+    left: -120px;
+}
